@@ -1,5 +1,7 @@
 # ☕ Coffee Sales Dashboard using Microsoft Excel
 
+<img width="1836" height="708" alt="Dashboard" src="https://github.com/user-attachments/assets/d26c3890-d062-41a7-af24-09dee278376a" />
+
 ## 📌 Project Overview
 
 This project demonstrates how Microsoft Excel Pivot Tables and Pivot Charts can transform raw transactional data into meaningful business insights through an interactive sales dashboard.
