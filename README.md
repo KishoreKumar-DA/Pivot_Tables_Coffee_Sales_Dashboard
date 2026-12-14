@@ -86,4 +86,4 @@ To analyze coffee shop sales data and build an executive dashboard that enables 
 
 Kishore Kumar
 
-Aspiring Data Analyst
+Data Analyst
